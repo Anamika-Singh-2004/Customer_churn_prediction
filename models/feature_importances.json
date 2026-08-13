@@ -1,0 +1,122 @@
+[
+    {
+        "Feature":"TotalCharges",
+        "Importance":0.193937501
+    },
+    {
+        "Feature":"MonthlyCharges",
+        "Importance":0.1689110419
+    },
+    {
+        "Feature":"tenure",
+        "Importance":0.1682353654
+    },
+    {
+        "Feature":"PaymentMethod_Electronic check",
+        "Importance":0.0424070496
+    },
+    {
+        "Feature":"InternetService_Fiber optic",
+        "Importance":0.0390337934
+    },
+    {
+        "Feature":"Contract_Two year",
+        "Importance":0.0317941549
+    },
+    {
+        "Feature":"gender_Male",
+        "Importance":0.028702578
+    },
+    {
+        "Feature":"OnlineSecurity_Yes",
+        "Importance":0.0267294703
+    },
+    {
+        "Feature":"PaperlessBilling",
+        "Importance":0.0258086564
+    },
+    {
+        "Feature":"TechSupport_Yes",
+        "Importance":0.0236980727
+    },
+    {
+        "Feature":"Partner",
+        "Importance":0.0229797088
+    },
+    {
+        "Feature":"Contract_One year",
+        "Importance":0.0224040914
+    },
+    {
+        "Feature":"OnlineBackup_Yes",
+        "Importance":0.0221148522
+    },
+    {
+        "Feature":"MultipleLines_Yes",
+        "Importance":0.0203976197
+    },
+    {
+        "Feature":"SeniorCitizen",
+        "Importance":0.0199354203
+    },
+    {
+        "Feature":"Dependents",
+        "Importance":0.019016187
+    },
+    {
+        "Feature":"DeviceProtection_Yes",
+        "Importance":0.0184441031
+    },
+    {
+        "Feature":"StreamingTV_Yes",
+        "Importance":0.017391183
+    },
+    {
+        "Feature":"StreamingMovies_Yes",
+        "Importance":0.0173301354
+    },
+    {
+        "Feature":"PaymentMethod_Credit card (automatic)",
+        "Importance":0.0137608525
+    },
+    {
+        "Feature":"PaymentMethod_Mailed check",
+        "Importance":0.0120803179
+    },
+    {
+        "Feature":"OnlineSecurity_No internet service",
+        "Importance":0.0065688404
+    },
+    {
+        "Feature":"DeviceProtection_No internet service",
+        "Importance":0.0061890924
+    },
+    {
+        "Feature":"StreamingMovies_No internet service",
+        "Importance":0.0059986462
+    },
+    {
+        "Feature":"TechSupport_No internet service",
+        "Importance":0.0049870196
+    },
+    {
+        "Feature":"OnlineBackup_No internet service",
+        "Importance":0.0049043203
+    },
+    {
+        "Feature":"InternetService_No",
+        "Importance":0.0044126623
+    },
+    {
+        "Feature":"MultipleLines_No phone service",
+        "Importance":0.0043677326
+    },
+    {
+        "Feature":"PhoneService",
+        "Importance":0.0040898749
+    },
+    {
+        "Feature":"StreamingTV_No internet service",
+        "Importance":0.0033696563
+    }
+]
