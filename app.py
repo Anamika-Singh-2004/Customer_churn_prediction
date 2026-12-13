@@ -126,6 +126,7 @@ def get_artifacts():
         fi_df = pd.read_json("models/feature_importances.json")
         return model, scaler, feature_names, metrics_data, fi_df
     except Exception as e:
+        st.error(f"Actual Error: {type(e).__name__}: {e}")
         return None, None, None, None, None
 
 # Header Banner
